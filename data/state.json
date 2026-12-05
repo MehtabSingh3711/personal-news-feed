@@ -37,8 +37,8 @@
     "title": "ollama: Get up and running with Kimi-K2.6, GLM-5.2, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o...",
     "url": "https://github.com/ollama/ollama",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-12-05T15:02:40.817827+00:00",
-    "score": 6.566585456938407,
+    "last_seen": "2026-12-05T23:43:48.348609+00:00",
+    "score": 6.458510388081914,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T05:04:18+00:00"
@@ -59,7 +59,7 @@
     "title": "transformers: \ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learnin...",
     "url": "https://github.com/huggingface/transformers",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-12-05T15:02:40.817804+00:00",
+    "last_seen": "2026-12-05T23:43:48.348580+00:00",
     "score": 6.095000000000001,
     "classification": "worth_knowing",
     "cluster_id": null,
@@ -81,8 +81,8 @@
     "title": "dify: Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collabor...",
     "url": "https://github.com/langgenius/dify",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-11-30T18:04:02.414377+00:00",
-    "score": 6.635,
+    "last_seen": "2026-12-05T23:43:48.348586+00:00",
+    "score": 6.632160642001341,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T18:27:07+00:00"
@@ -92,8 +92,8 @@
     "title": "open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
     "url": "https://github.com/open-webui/open-webui",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-12-05T15:02:40.817821+00:00",
-    "score": 6.596716153356404,
+    "last_seen": "2026-12-05T23:43:48.348604+00:00",
+    "score": 6.485088358447916,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T07:24:21+00:00"
@@ -103,8 +103,8 @@
     "title": "langchain: The agent engineering platform.",
     "url": "https://github.com/langchain-ai/langchain",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-05T15:02:40.817812+00:00",
-    "score": 6.45047966125953,
+    "last_seen": "2026-12-05T23:43:48.348599+00:00",
+    "score": 6.52639327436468,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T10:53:48+00:00"
@@ -125,8 +125,8 @@
     "title": "graphify: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable know...",
     "url": "https://github.com/Graphify-Labs/graphify",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-05T15:02:40.817858+00:00",
-    "score": 6.249324863945475,
+    "last_seen": "2026-12-05T23:43:48.348583+00:00",
+    "score": 6.575,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T21:58:19+00:00"
@@ -136,8 +136,8 @@
     "title": "MoneyPrinterTurbo: \u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or ke...",
     "url": "https://github.com/harry0703/MoneyPrinterTurbo",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-05T15:02:40.817855+00:00",
-    "score": 6.263266460365713,
+    "last_seen": "2026-12-05T23:43:48.348630+00:00",
+    "score": 6.190955892522801,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T04:44:30+00:00"
@@ -169,8 +169,8 @@
     "title": "mem0: Universal memory layer for AI Agents",
     "url": "https://github.com/mem0ai/mem0",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-05T15:02:40.817853+00:00",
-    "score": 6.426300615414886,
+    "last_seen": "2026-12-05T23:43:48.348624+00:00",
+    "score": 6.33476660548356,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T13:34:33+00:00"
@@ -191,8 +191,8 @@
     "title": "strix: Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
     "url": "https://github.com/usestrix/strix",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-05T15:02:40.817846+00:00",
-    "score": 6.481212399317076,
+    "last_seen": "2026-12-05T23:43:48.348619+00:00",
+    "score": 6.3832037123339855,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T22:06:33+00:00"
@@ -224,8 +224,8 @@
     "title": "claude-mem: Persistent Context Across Sessions for Every Agent \u2013 Captures everything your agent ...",
     "url": "https://github.com/thedotmack/claude-mem",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-05T15:02:40.817830+00:00",
-    "score": 6.553465438697264,
+    "last_seen": "2026-12-05T23:43:48.348612+00:00",
+    "score": 6.4469373582552905,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T13:27:35+00:00"
@@ -235,8 +235,8 @@
     "title": "ragflow: RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses ...",
     "url": "https://github.com/infiniflow/ragflow",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-03T19:14:25.054036+00:00",
-    "score": 6.65,
+    "last_seen": "2026-12-05T23:43:48.348588+00:00",
+    "score": 6.585844576632379,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T13:21:23+00:00"
@@ -246,8 +246,8 @@
     "title": "hello-agents: \ud83d\udcda \u300a\u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u667a\u80fd\u4f53\u300b\u2014\u2014\u4ece\u96f6\u5f00\u59cb\u7684\u667a\u80fd\u4f53\u539f\u7406\u4e0e\u5b9e\u8df5\u6559\u7a0b",
     "url": "https://github.com/datawhalechina/hello-agents",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-05T15:02:40.817878+00:00",
-    "score": 6.125923425768687,
+    "last_seen": "2026-12-05T23:43:48.348643+00:00",
+    "score": 6.069807046774313,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T09:09:57+00:00"
@@ -257,8 +257,8 @@
     "title": "headroom: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer...",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-05T15:02:40.817818+00:00",
-    "score": 6.596754120362574,
+    "last_seen": "2026-12-05T23:43:48.348602+00:00",
+    "score": 6.485121848989097,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T16:23:25+00:00"
@@ -323,8 +323,8 @@
     "title": "TradingAgents: TradingAgents: Multi-Agents LLM Financial Trading Framework",
     "url": "https://github.com/TauricResearch/TradingAgents",
     "first_seen": "2026-09-14T02:54:38.912939+00:00",
-    "last_seen": "2026-12-05T15:02:40.817850+00:00",
-    "score": 6.467220757612558,
+    "last_seen": "2026-12-05T23:43:48.348622+00:00",
+    "score": 6.370861832336183,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-09-07T22:51:54+00:00"
@@ -389,8 +389,8 @@
     "title": "DeepTutor: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
     "url": "https://github.com/HKUDS/DeepTutor",
     "first_seen": "2026-10-29T12:11:18.266468+00:00",
-    "last_seen": "2026-12-05T15:02:40.817753+00:00",
-    "score": 7.364999999999999,
+    "last_seen": "2026-12-05T23:43:48.348556+00:00",
+    "score": 6.34893740142595,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-10-29T10:14:05+00:00"
@@ -428,28 +428,6 @@
     "cluster_id": null,
     "published_date": "2026-11-04T13:59:58+00:00"
   },
-  "f116740b783d0131": {
-    "item_id": "f116740b783d0131",
-    "title": "Bank of England hikes rates to 4%, first raise since 2023, says more may come amid high UK inflation",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-hikes-rates-to-4-first-raise-since-2023-says-more-may-come-amid-high-uk-inflation/articleshow/135574865.cms",
-    "first_seen": "2026-11-05T13:54:43.572507+00:00",
-    "last_seen": "2026-11-05T23:09:38.391263+00:00",
-    "score": 7.313407311478713,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-05T13:06:47+00:00"
-  },
-  "b7b09ffd67954eb8": {
-    "item_id": "b7b09ffd67954eb8",
-    "title": "Eurozone bond yields edge lower as oil prices stabilise, ECB rate bets ease",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/eurozone-bond-yields-edge-lower-as-oil-prices-stabilise-ecb-rate-bets-ease/articleshow/135568561.cms",
-    "first_seen": "2026-11-05T13:54:43.572517+00:00",
-    "last_seen": "2026-11-05T23:09:38.391282+00:00",
-    "score": 6.7725961802680335,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-05T10:03:00+00:00"
-  },
   "898a2be464372bb7": {
     "item_id": "898a2be464372bb7",
     "title": "What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?",
@@ -460,17 +438,6 @@
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-11-04T08:24:54+00:00"
-  },
-  "cdaa878bf5ad387c": {
-    "item_id": "cdaa878bf5ad387c",
-    "title": "Fed's Beth Hammack and Thomas Barkin favour gradual rate hikes as inflation stays high",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-hammack-and-barkin-favour-gradual-rate-hikes-as-inflation-stays-high/articleshow/135585595.cms",
-    "first_seen": "2026-11-05T23:09:38.391269+00:00",
-    "last_seen": "2026-11-05T23:09:38.391269+00:00",
-    "score": 6.998999999999999,
-    "classification": "worth_knowing",
-    "cluster_id": "cluster_markets_84",
-    "published_date": "2026-11-05T19:42:40+00:00"
   },
   "a889fd3515f43652": {
     "item_id": "a889fd3515f43652",
@@ -526,17 +493,6 @@
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-11-04T05:37:24+00:00"
-  },
-  "edc01c559d037732": {
-    "item_id": "edc01c559d037732",
-    "title": "DSRS: Teaching MLLMs to Perceive, Reason, and Segment in Complex Driving Scenes",
-    "url": "https://tldr.takara.ai/p/2611.06160",
-    "first_seen": "2026-11-05T23:09:38.391363+00:00",
-    "last_seen": "2026-11-05T23:09:38.391363+00:00",
-    "score": 6.025635337213827,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-04T08:39:51+00:00"
   },
   "b159cea0e789f221": {
     "item_id": "b159cea0e789f221",
@@ -1687,8 +1643,8 @@
     "title": "crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborativ...",
     "url": "https://github.com/crewAIInc/crewAI",
     "first_seen": "2026-11-18T00:22:46.231908+00:00",
-    "last_seen": "2026-12-05T15:02:40.817840+00:00",
-    "score": 6.503534693780968,
+    "last_seen": "2026-12-05T23:43:48.348616+00:00",
+    "score": 6.402893973463142,
     "classification": "worth_knowing",
     "cluster_id": "cluster_github_22",
     "published_date": "2026-11-17T23:49:16+00:00"
@@ -1973,8 +1929,8 @@
     "title": "caveman: why use many token when few token do trick. Skill + local proxy for coding agents: short...",
     "url": "https://github.com/JuliusBrussee/caveman",
     "first_seen": "2026-11-20T00:11:11.998417+00:00",
-    "last_seen": "2026-12-05T15:02:40.817824+00:00",
-    "score": 6.59167617383853,
+    "last_seen": "2026-12-05T23:43:48.348607+00:00",
+    "score": 6.480642645610923,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-11-20T00:03:53+00:00"
@@ -2083,8 +2039,8 @@
     "title": "streamlit: Streamlit \u2014 The agent-native framework for data apps and dashboards.",
     "url": "https://github.com/streamlit/streamlit",
     "first_seen": "2026-11-20T14:48:44.733988+00:00",
-    "last_seen": "2026-12-04T12:31:21.691326+00:00",
-    "score": 6.65,
+    "last_seen": "2026-12-05T23:43:48.348591+00:00",
+    "score": 6.5452349367560725,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-11-20T13:30:07+00:00"
@@ -2160,8 +2116,8 @@
     "title": "ai-agent-book: \u300a\u6df1\u5165\u7406\u89e3 AI Agent\uff1a\u8bbe\u8ba1\u539f\u7406\u4e0e\u5de5\u7a0b\u5b9e\u8df5\u300b\uff08\u674e\u535a\u6770 \u8457\uff09\u5f00\u6e90\u4e3b\u4ed3\u5e93\uff1a\u5168\u4e66\u6b63\u6587\u3001\u7f16\u8bd1\u7248 PDF \u4e0e\u6309\u7ae0\u914d\u5957\u4ee3\u7801",
     "url": "https://github.com/bojieli/ai-agent-book",
     "first_seen": "2026-11-22T04:38:15.935308+00:00",
-    "last_seen": "2026-12-05T15:02:40.817833+00:00",
-    "score": 6.368219414921823,
+    "last_seen": "2026-12-05T23:43:48.348614+00:00",
+    "score": 6.422734849119373,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-11-22T04:33:29+00:00"
@@ -3689,8 +3645,8 @@
     "title": "PaddleOCR: Turn any PDF or image document into structured data for your AI. A powerful, lightweig...",
     "url": "https://github.com/PaddlePaddle/PaddleOCR",
     "first_seen": "2026-12-03T19:14:25.054054+00:00",
-    "last_seen": "2026-12-05T15:02:40.817875+00:00",
-    "score": 6.137265986839437,
+    "last_seen": "2026-12-05T23:43:48.348640+00:00",
+    "score": 6.079812200553362,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-03T07:14:18+00:00"
@@ -3821,8 +3777,8 @@
     "title": "Agentic Geometric Perception",
     "url": "https://arxiv.org/abs/2612.06322",
     "first_seen": "2026-12-04T12:31:21.691292+00:00",
-    "last_seen": "2026-12-05T15:02:40.817789+00:00",
-    "score": 6.86092641199283,
+    "last_seen": "2026-12-05T23:43:48.348572+00:00",
+    "score": 6.754787875602314,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-02T19:00:00+00:00"
@@ -3887,8 +3843,8 @@
     "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
     "url": "https://arxiv.org/abs/2612.05233",
     "first_seen": "2026-12-04T12:31:21.691372+00:00",
-    "last_seen": "2026-12-05T15:02:40.817866+00:00",
-    "score": 6.219644238875357,
+    "last_seen": "2026-12-05T23:43:48.348633+00:00",
+    "score": 6.178254145436198,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-02T19:00:00+00:00"
@@ -3942,8 +3898,8 @@
     "title": "Fed rate hike seen next week, with two on tap in 2027",
     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
     "first_seen": "2026-12-05T15:02:40.817798+00:00",
-    "last_seen": "2026-12-05T15:02:40.817798+00:00",
-    "score": 6.859019097466959,
+    "last_seen": "2026-12-05T23:43:48.348577+00:00",
+    "score": 6.782375092659125,
     "classification": "worth_knowing",
     "cluster_id": "cluster_markets_99",
     "published_date": "2026-12-05T03:54:16+00:00"
@@ -3953,8 +3909,8 @@
     "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
     "url": "https://tldr.takara.ai/p/2612.05651",
     "first_seen": "2026-12-05T15:02:40.817861+00:00",
-    "last_seen": "2026-12-05T15:02:40.817861+00:00",
-    "score": 6.231059277703664,
+    "last_seen": "2026-12-05T23:43:48.348635+00:00",
+    "score": 6.168441806252238,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-03T13:11:58+00:00"
@@ -3964,8 +3920,8 @@
     "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
     "url": "https://tldr.takara.ai/p/2612.02438",
     "first_seen": "2026-12-05T15:02:40.817870+00:00",
-    "last_seen": "2026-12-05T15:02:40.817870+00:00",
-    "score": 6.1886995564620255,
+    "last_seen": "2026-12-05T23:43:48.348638+00:00",
+    "score": 6.154658844841868,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-01T18:59:02+00:00"
@@ -3975,8 +3931,8 @@
     "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
     "url": "https://arxiv.org/abs/2612.04936",
     "first_seen": "2026-12-05T15:02:40.817881+00:00",
-    "last_seen": "2026-12-05T15:02:40.817881+00:00",
-    "score": 6.04499117608057,
+    "last_seen": "2026-12-05T23:43:48.348645+00:00",
+    "score": 6.047525815423584,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-02T19:00:00+00:00"
@@ -3991,5 +3947,27 @@
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-03T14:23:46+00:00"
+  },
+  "910052f73943b6b1": {
+    "item_id": "910052f73943b6b1",
+    "title": "India bonds steady, shrug off outsized RBI rate hike",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms",
+    "first_seen": "2026-12-05T23:43:48.348594+00:00",
+    "last_seen": "2026-12-05T23:43:48.348594+00:00",
+    "score": 6.6710881316657105,
+    "classification": "worth_knowing",
+    "cluster_id": "cluster_markets_116",
+    "published_date": "2026-12-04T12:57:30+00:00"
+  },
+  "c08b161b69401fc0": {
+    "item_id": "c08b161b69401fc0",
+    "title": "Don\u2019t consider FCRA Amendment Bill during Winter Session, allow JPC to finish its work: Venugopal",
+    "url": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece",
+    "first_seen": "2026-12-05T23:43:48.348626+00:00",
+    "last_seen": "2026-12-05T23:43:48.348626+00:00",
+    "score": 6.206522476327169,
+    "classification": "worth_knowing",
+    "cluster_id": null,
+    "published_date": "2026-12-05T16:47:08+00:00"
   }
 }
