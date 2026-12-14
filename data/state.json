@@ -4,8 +4,8 @@
     "title": "ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and ...",
     "url": "https://github.com/affaan-m/ECC",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-12-13T03:44:28.746596+00:00",
-    "score": 6.0395043230177,
+    "last_seen": "2026-12-14T11:59:16.653366+00:00",
+    "score": 6.6351429662734125,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T00:11:29+00:00"
@@ -37,8 +37,8 @@
     "title": "ollama: Get up and running with Kimi-K2.6, GLM-5.2, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o...",
     "url": "https://github.com/ollama/ollama",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-12-13T20:46:22.525477+00:00",
-    "score": 6.635,
+    "last_seen": "2026-12-14T11:59:16.653385+00:00",
+    "score": 6.514132710483281,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T05:04:18+00:00"
@@ -59,7 +59,7 @@
     "title": "transformers: \ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learnin...",
     "url": "https://github.com/huggingface/transformers",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-12-13T20:46:22.525483+00:00",
+    "last_seen": "2026-12-14T11:59:16.653324+00:00",
     "score": 6.275,
     "classification": "worth_knowing",
     "cluster_id": null,
@@ -70,8 +70,8 @@
     "title": "firecrawl: The context API to search, scrape, and interact with the web at scale. \ud83d\udd25",
     "url": "https://github.com/firecrawl/firecrawl",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-12-07T05:45:21.609243+00:00",
-    "score": 6.648245573966939,
+    "last_seen": "2026-12-14T11:59:16.653320+00:00",
+    "score": 6.65,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T13:05:35+00:00"
@@ -92,8 +92,8 @@
     "title": "open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
     "url": "https://github.com/open-webui/open-webui",
     "first_seen": "2026-08-08T18:35:22.499629+00:00",
-    "last_seen": "2026-12-13T20:46:22.525494+00:00",
-    "score": 6.635,
+    "last_seen": "2026-12-14T11:59:16.653327+00:00",
+    "score": 6.335,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T07:24:21+00:00"
@@ -125,8 +125,8 @@
     "title": "graphify: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable know...",
     "url": "https://github.com/Graphify-Labs/graphify",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-13T20:46:22.525618+00:00",
-    "score": 6.280900135162919,
+    "last_seen": "2026-12-14T11:59:16.653379+00:00",
+    "score": 6.378670896110047,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T21:58:19+00:00"
@@ -136,8 +136,8 @@
     "title": "MoneyPrinterTurbo: \u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or ke...",
     "url": "https://github.com/harry0703/MoneyPrinterTurbo",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-13T20:46:22.525544+00:00",
-    "score": 6.409740787094284,
+    "last_seen": "2026-12-14T11:59:16.653331+00:00",
+    "score": 6.455,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T04:44:30+00:00"
@@ -169,8 +169,8 @@
     "title": "mem0: Universal memory layer for AI Agents",
     "url": "https://github.com/mem0ai/mem0",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-13T20:46:22.525629+00:00",
-    "score": 6.136355442895386,
+    "last_seen": "2026-12-14T11:59:16.653435+00:00",
+    "score": 6.040466829920217,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T13:34:33+00:00"
@@ -180,8 +180,8 @@
     "title": "llama_index: LlamaIndex is the leading document agent and OCR platform",
     "url": "https://github.com/run-llama/llama_index",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-13T20:46:22.525597+00:00",
-    "score": 6.3340024443335885,
+    "last_seen": "2026-12-14T11:59:16.653419+00:00",
+    "score": 6.19914624688709,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T21:23:50+00:00"
@@ -191,8 +191,8 @@
     "title": "strix: Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
     "url": "https://github.com/usestrix/strix",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-12T09:04:29.920398+00:00",
-    "score": 6.563092275700506,
+    "last_seen": "2026-12-14T11:59:16.653370+00:00",
+    "score": 6.60034527593918,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T22:06:33+00:00"
@@ -213,8 +213,8 @@
     "title": "claude-mem: Persistent Context Across Sessions for Every Agent \u2013 Captures everything your agent ...",
     "url": "https://github.com/thedotmack/claude-mem",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-12T09:04:29.920373+00:00",
-    "score": 6.65,
+    "last_seen": "2026-12-14T11:59:16.653348+00:00",
+    "score": 6.075,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T13:27:35+00:00"
@@ -224,8 +224,8 @@
     "title": "ragflow: RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses ...",
     "url": "https://github.com/infiniflow/ragflow",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-13T20:46:22.525539+00:00",
-    "score": 6.640672124301355,
+    "last_seen": "2026-12-14T11:59:16.653352+00:00",
+    "score": 6.65,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T13:21:23+00:00"
@@ -246,8 +246,8 @@
     "title": "headroom: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer...",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "first_seen": "2026-08-08T18:35:22.500034+00:00",
-    "last_seen": "2026-12-13T20:46:22.525549+00:00",
-    "score": 6.525580290073911,
+    "last_seen": "2026-12-14T11:59:16.653376+00:00",
+    "score": 6.570545672390143,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-08T16:23:25+00:00"
@@ -257,8 +257,8 @@
     "title": "anything-llm: Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a ...",
     "url": "https://github.com/Mintplex-Labs/anything-llm",
     "first_seen": "2026-08-09T06:45:14.656075+00:00",
-    "last_seen": "2026-12-07T05:45:21.609293+00:00",
-    "score": 6.446549321257673,
+    "last_seen": "2026-12-14T11:59:16.653432+00:00",
+    "score": 6.107605352632744,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-07T23:30:24+00:00"
@@ -268,7 +268,7 @@
     "title": "ai-engineering-from-scratch: Learn it. Build it. Ship it for others.",
     "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
     "first_seen": "2026-08-09T12:38:21.565741+00:00",
-    "last_seen": "2026-12-13T20:46:22.525517+00:00",
+    "last_seen": "2026-12-14T11:59:16.653337+00:00",
     "score": 6.65,
     "classification": "worth_knowing",
     "cluster_id": null,
@@ -279,8 +279,8 @@
     "title": "langgraph: Build resilient agents.",
     "url": "https://github.com/langchain-ai/langgraph",
     "first_seen": "2026-08-13T12:57:02.935576+00:00",
-    "last_seen": "2026-12-13T20:46:22.525587+00:00",
-    "score": 6.465386191465421,
+    "last_seen": "2026-12-14T11:59:16.653362+00:00",
+    "score": 6.327346222359445,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-08-12T20:03:25+00:00"
@@ -290,8 +290,8 @@
     "title": "TradingAgents: TradingAgents: Multi-Agents LLM Financial Trading Framework",
     "url": "https://github.com/TauricResearch/TradingAgents",
     "first_seen": "2026-09-14T02:54:38.912939+00:00",
-    "last_seen": "2026-12-13T20:46:22.525506+00:00",
-    "score": 6.455,
+    "last_seen": "2026-12-14T11:59:16.653382+00:00",
+    "score": 6.518478984503947,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-09-07T22:51:54+00:00"
@@ -301,8 +301,8 @@
     "title": "crawl4ai: Open-source web crawler and scraper for LLMs and AI agents: any website into clean, LLM...",
     "url": "https://github.com/unclecode/crawl4ai",
     "first_seen": "2026-09-25T10:58:35.032105+00:00",
-    "last_seen": "2026-12-02T14:47:17.532740+00:00",
-    "score": 6.169800455893231,
+    "last_seen": "2026-12-14T11:59:16.653356+00:00",
+    "score": 6.455,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-09-25T06:37:14+00:00"
@@ -317,17 +317,6 @@
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-09-29T17:05:37+00:00"
-  },
-  "39478a144fc5c67c": {
-    "item_id": "39478a144fc5c67c",
-    "title": "serviette: Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with live da...",
-    "url": "https://github.com/pathwaycom/serviette",
-    "first_seen": "2026-10-14T21:12:46.718817+00:00",
-    "last_seen": "2026-11-13T23:08:53.970361+00:00",
-    "score": 6.006832746114364,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-10-14T16:56:37+00:00"
   },
   "c96124f4b44fb812": {
     "item_id": "c96124f4b44fb812",
@@ -356,7 +345,7 @@
     "title": "DeepTutor: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
     "url": "https://github.com/HKUDS/DeepTutor",
     "first_seen": "2026-10-29T12:11:18.266468+00:00",
-    "last_seen": "2026-12-13T20:46:22.525423+00:00",
+    "last_seen": "2026-12-14T11:59:16.653287+00:00",
     "score": 7.664999999999999,
     "classification": "worth_knowing",
     "cluster_id": null,
@@ -389,7 +378,7 @@
     "title": "t3code: The best way to control Claude Code, Codex and more from any computer or phone",
     "url": "https://github.com/pingdotgg/t3code",
     "first_seen": "2026-11-12T14:30:20.541653+00:00",
-    "last_seen": "2026-12-13T20:46:22.525511+00:00",
+    "last_seen": "2026-12-14T11:59:16.653334+00:00",
     "score": 6.65,
     "classification": "worth_knowing",
     "cluster_id": null,
@@ -417,17 +406,6 @@
     "cluster_id": null,
     "published_date": "2026-11-11T19:00:00+00:00"
   },
-  "5879cc027e780c7e": {
-    "item_id": "5879cc027e780c7e",
-    "title": "Model Distribution-Aware Multimodal Dataset Distillation",
-    "url": "https://tldr.takara.ai/p/2611.16418",
-    "first_seen": "2026-11-13T13:47:01.139729+00:00",
-    "last_seen": "2026-11-14T04:32:54.471540+00:00",
-    "score": 6.56898184764927,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-12T07:29:09+00:00"
-  },
   "8700cfa3b55454d4": {
     "item_id": "8700cfa3b55454d4",
     "title": "Beyond Compressing Everything: Contrastive Memory Learning for Selective Context Compression",
@@ -450,17 +428,6 @@
     "cluster_id": null,
     "published_date": "2026-11-10T19:00:00+00:00"
   },
-  "10c97eae49667222": {
-    "item_id": "10c97eae49667222",
-    "title": "SignRot: LLM Quantization with Massive Outlier-Aware Sign-Adjusted Rotation",
-    "url": "https://tldr.takara.ai/p/2611.16502",
-    "first_seen": "2026-11-13T13:47:01.139844+00:00",
-    "last_seen": "2026-11-14T04:32:54.471575+00:00",
-    "score": 6.282289977069455,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-12T09:05:14+00:00"
-  },
   "60c664feb851f93c": {
     "item_id": "60c664feb851f93c",
     "title": "HiVE-VQA: Hierarchical Interaction via Volumetric Embedding for Video Quality Assessment",
@@ -471,17 +438,6 @@
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-11-12T17:32:10+00:00"
-  },
-  "dd55a1fe5a0f3503": {
-    "item_id": "dd55a1fe5a0f3503",
-    "title": "SPADE: Soft Prompts for Ai-text DEtection",
-    "url": "https://tldr.takara.ai/p/2611.16929",
-    "first_seen": "2026-11-13T13:47:01.139866+00:00",
-    "last_seen": "2026-11-14T04:32:54.471591+00:00",
-    "score": 6.136675751040575,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-12T15:16:19+00:00"
   },
   "0b212dc91a5f0b88": {
     "item_id": "0b212dc91a5f0b88",
@@ -494,50 +450,6 @@
     "cluster_id": null,
     "published_date": "2026-11-11T19:00:00+00:00"
   },
-  "ea8cd56a65be958e": {
-    "item_id": "ea8cd56a65be958e",
-    "title": "DeepStress: Stress-Testing Deep Search Agents",
-    "url": "https://arxiv.org/abs/2607.13920",
-    "first_seen": "2026-11-13T13:47:01.139921+00:00",
-    "last_seen": "2026-11-14T04:32:54.471607+00:00",
-    "score": 6.026307785888081,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-11T19:00:00+00:00"
-  },
-  "0f6ebb0fa3c27c46": {
-    "item_id": "0f6ebb0fa3c27c46",
-    "title": "US is ready to give India what it wants after 2 years",
-    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-assures-india-lower-tariffs-than-peers-in-trade-deal/articleshow/135805660.cms",
-    "first_seen": "2026-11-13T23:08:53.970231+00:00",
-    "last_seen": "2026-11-13T23:08:53.970231+00:00",
-    "score": 6.636003381076779,
-    "classification": "worth_knowing",
-    "cluster_id": "cluster_markets_42",
-    "published_date": "2026-11-13T13:47:53+00:00"
-  },
-  "28b92ba1a45029f2": {
-    "item_id": "28b92ba1a45029f2",
-    "title": "US stocks: S&P 500, Nasdaq close lower as Nvidia woes and rate-hike bets pressure US market",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-sp-500-nasdaq-close-lower-as-rate-hike-bets-pressure-tech-shares/articleshow/135815984.cms",
-    "first_seen": "2026-11-13T23:08:53.970251+00:00",
-    "last_seen": "2026-11-13T23:08:53.970251+00:00",
-    "score": 7.679,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-13T21:12:21+00:00"
-  },
-  "ec8a5581e8f79f30": {
-    "item_id": "ec8a5581e8f79f30",
-    "title": "Fed officials signal further rate hikes as inflation remains elevated",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-officials-signal-further-rate-hikes-as-inflation-remains-elevated/articleshow/135816363.cms",
-    "first_seen": "2026-11-13T23:08:53.970258+00:00",
-    "last_seen": "2026-11-13T23:08:53.970258+00:00",
-    "score": 6.998999999999999,
-    "classification": "worth_knowing",
-    "cluster_id": "cluster_markets_87",
-    "published_date": "2026-11-13T21:09:16+00:00"
-  },
   "51d8032014638c1e": {
     "item_id": "51d8032014638c1e",
     "title": "A frontier machine intelligence for human neuroimaging",
@@ -548,17 +460,6 @@
     "classification": "worth_knowing",
     "cluster_id": "cluster_ai_research_5",
     "published_date": "2026-11-10T19:00:00+00:00"
-  },
-  "bc3f1cfd688dd11a": {
-    "item_id": "bc3f1cfd688dd11a",
-    "title": "How Amplitude ships product improvements in 1\u20132 days with OpenAI",
-    "url": "https://openai.com/business/customer-stories/amplitude",
-    "first_seen": "2026-11-13T23:08:53.970357+00:00",
-    "last_seen": "2026-11-13T23:08:53.970357+00:00",
-    "score": 6.006943234374602,
-    "classification": "worth_knowing",
-    "cluster_id": "cluster_ai_research_1323",
-    "published_date": "2026-11-12T20:00:00+00:00"
   },
   "2f90b65c3c7179ad": {
     "item_id": "2f90b65c3c7179ad",
@@ -587,33 +488,11 @@
     "title": "cherry-studio: Your AI workspace for models, agents, and productivity.",
     "url": "https://github.com/CherryHQ/cherry-studio",
     "first_seen": "2026-11-14T04:32:54.471530+00:00",
-    "last_seen": "2026-12-13T20:46:22.525534+00:00",
+    "last_seen": "2026-12-14T11:59:16.653359+00:00",
     "score": 6.65,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-11-14T04:09:53+00:00"
-  },
-  "2a9149c46b00248e": {
-    "item_id": "2a9149c46b00248e",
-    "title": "EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming",
-    "url": "https://arxiv.org/abs/2611.16728",
-    "first_seen": "2026-11-14T04:32:54.471594+00:00",
-    "last_seen": "2026-11-14T04:32:54.471594+00:00",
-    "score": 6.111771448020376,
-    "classification": "worth_knowing",
-    "cluster_id": null,
-    "published_date": "2026-11-11T19:00:00+00:00"
-  },
-  "fee5d35de2daadf7": {
-    "item_id": "fee5d35de2daadf7",
-    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-    "url": "https://openai.com/business/customer-stories/shield",
-    "first_seen": "2026-11-14T04:32:54.471602+00:00",
-    "last_seen": "2026-11-14T04:32:54.471602+00:00",
-    "score": 6.080597616318704,
-    "classification": "worth_knowing",
-    "cluster_id": "cluster_ai_research_1323",
-    "published_date": "2026-11-13T08:00:00+00:00"
   },
   "c41be9ba92c2570f": {
     "item_id": "c41be9ba92c2570f",
@@ -829,8 +708,8 @@
     "title": "crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborativ...",
     "url": "https://github.com/crewAIInc/crewAI",
     "first_seen": "2026-11-18T00:22:46.231908+00:00",
-    "last_seen": "2026-12-13T20:46:22.525608+00:00",
-    "score": 6.288144815631065,
+    "last_seen": "2026-12-14T11:59:16.653345+00:00",
+    "score": 6.635,
     "classification": "worth_knowing",
     "cluster_id": "cluster_github_22",
     "published_date": "2026-11-17T23:49:16+00:00"
@@ -2699,7 +2578,7 @@
     "title": "hindsight: Hindsight: Agent Memory That Learns",
     "url": "https://github.com/hindsightai/hindsight",
     "first_seen": "2026-12-02T14:47:17.532670+00:00",
-    "last_seen": "2026-12-13T20:46:22.525522+00:00",
+    "last_seen": "2026-12-14T11:59:16.653340+00:00",
     "score": 6.65,
     "classification": "worth_knowing",
     "cluster_id": null,
@@ -3887,8 +3766,8 @@
     "title": "Real-Time VLAs with World Model Foresight",
     "url": "https://arxiv.org/abs/2612.17132",
     "first_seen": "2026-12-11T13:13:58.106622+00:00",
-    "last_seen": "2026-12-13T20:46:22.525566+00:00",
-    "score": 6.513090369196251,
+    "last_seen": "2026-12-14T11:59:16.653394+00:00",
+    "score": 6.465782025386981,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-09T19:00:00+00:00"
@@ -3909,8 +3788,8 @@
     "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
     "url": "https://arxiv.org/abs/2612.16118",
     "first_seen": "2026-12-11T13:13:58.106675+00:00",
-    "last_seen": "2026-12-13T20:46:22.525602+00:00",
-    "score": 6.315833640243908,
+    "last_seen": "2026-12-14T11:59:16.653415+00:00",
+    "score": 6.2634225471637635,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-09T19:00:00+00:00"
@@ -4008,8 +3887,8 @@
     "title": "How to Train a Frontier LLM-based ASR Model",
     "url": "https://arxiv.org/abs/2612.15931",
     "first_seen": "2026-12-12T09:04:29.920331+00:00",
-    "last_seen": "2026-12-13T20:46:22.525450+00:00",
-    "score": 6.852384305671716,
+    "last_seen": "2026-12-14T11:59:16.653314+00:00",
+    "score": 6.815696540195587,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-09T19:00:00+00:00"
@@ -4019,8 +3898,8 @@
     "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
     "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms",
     "first_seen": "2026-12-12T09:04:29.920339+00:00",
-    "last_seen": "2026-12-13T20:46:22.525573+00:00",
-    "score": 6.4745887522994545,
+    "last_seen": "2026-12-14T11:59:16.653412+00:00",
+    "score": 6.3553896166654305,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-12T03:54:46+00:00"
@@ -4063,10 +3942,98 @@
     "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
     "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
     "first_seen": "2026-12-13T20:46:22.525464+00:00",
-    "last_seen": "2026-12-13T20:46:22.525464+00:00",
-    "score": 6.525987455751345,
+    "last_seen": "2026-12-14T11:59:16.653373+00:00",
+    "score": 6.577634034185011,
     "classification": "worth_knowing",
     "cluster_id": null,
     "published_date": "2026-12-13T06:01:25+00:00"
+  },
+  "619ed765dbcbcead": {
+    "item_id": "619ed765dbcbcead",
+    "title": "Vedanta Iron and Steel shares jump 5% as board approves merger of three companies. What shareholders must know",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-iron-and-steel-shares-jump-5-as-board-approves-merger-of-three-companies-what-shareholders-must-know/articleshow/136718926.cms",
+    "first_seen": "2026-12-14T11:59:16.653305+00:00",
+    "last_seen": "2026-12-14T11:59:16.653305+00:00",
+    "score": 7.219,
+    "classification": "worth_knowing",
+    "cluster_id": null,
+    "published_date": "2026-12-14T07:23:15+00:00"
+  },
+  "e6e565bd9322529f": {
+    "item_id": "e6e565bd9322529f",
+    "title": "How NVIDIA scales expertise with ChatGPT Work",
+    "url": "https://openai.com/index/nvidia/chatgpt-work",
+    "first_seen": "2026-12-14T11:59:16.653388+00:00",
+    "last_seen": "2026-12-14T11:59:16.653388+00:00",
+    "score": 6.469999999999999,
+    "classification": "worth_knowing",
+    "cluster_id": "cluster_ai_research_432",
+    "published_date": "2026-08-18T00:00:00+00:00"
+  },
+  "cc69e4716c75b202": {
+    "item_id": "cc69e4716c75b202",
+    "title": "One Perturbation Is All You Need: Universal Test-Time Defense for CLIP via Prototype-Guided Bidirectional Optimization",
+    "url": "https://tldr.takara.ai/p/2612.13157",
+    "first_seen": "2026-12-14T11:59:16.653398+00:00",
+    "last_seen": "2026-12-14T11:59:16.653398+00:00",
+    "score": 6.439157048793552,
+    "classification": "worth_knowing",
+    "cluster_id": null,
+    "published_date": "2026-12-08T13:22:40+00:00"
+  },
+  "22d377e896b083d5": {
+    "item_id": "22d377e896b083d5",
+    "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+    "url": "https://arxiv.org/abs/2612.12662",
+    "first_seen": "2026-12-14T11:59:16.653403+00:00",
+    "last_seen": "2026-12-14T11:59:16.653403+00:00",
+    "score": 6.399965750063099,
+    "classification": "worth_knowing",
+    "cluster_id": "cluster_ai_research_27",
+    "published_date": "2026-12-07T19:00:00+00:00"
+  },
+  "fb2757aeeb4b391f": {
+    "item_id": "fb2757aeeb4b391f",
+    "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+    "first_seen": "2026-12-14T11:59:16.653407+00:00",
+    "last_seen": "2026-12-14T11:59:16.653407+00:00",
+    "score": 6.37,
+    "classification": "worth_knowing",
+    "cluster_id": "cluster_markets_91",
+    "published_date": "2026-12-14T10:27:27+00:00"
+  },
+  "11f82015d44f994a": {
+    "item_id": "11f82015d44f994a",
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "url": "https://arxiv.org/abs/2612.12533",
+    "first_seen": "2026-12-14T11:59:16.653423+00:00",
+    "last_seen": "2026-12-14T11:59:16.653423+00:00",
+    "score": 6.180696915034614,
+    "classification": "worth_knowing",
+    "cluster_id": null,
+    "published_date": "2026-12-07T19:00:00+00:00"
+  },
+  "8eb4c22c0b7ee179": {
+    "item_id": "8eb4c22c0b7ee179",
+    "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization",
+    "url": "https://tldr.takara.ai/p/2612.16122",
+    "first_seen": "2026-12-14T11:59:16.653427+00:00",
+    "last_seen": "2026-12-14T11:59:16.653427+00:00",
+    "score": 6.146126168761625,
+    "classification": "worth_knowing",
+    "cluster_id": null,
+    "published_date": "2026-12-10T04:52:30+00:00"
+  },
+  "4b1740178616d691": {
+    "item_id": "4b1740178616d691",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "url": "https://arxiv.org/abs/2612.18627",
+    "first_seen": "2026-12-14T11:59:16.653438+00:00",
+    "last_seen": "2026-12-14T11:59:16.653438+00:00",
+    "score": 6.030383027750547,
+    "classification": "worth_knowing",
+    "cluster_id": null,
+    "published_date": "2026-12-10T19:00:00+00:00"
   }
 }
